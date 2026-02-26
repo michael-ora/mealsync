@@ -1,0 +1,143 @@
+.settings-container {
+    min-height: 100vh;
+    background: var(--gray-50);
+    padding: var(--spacing-lg) var(--spacing-md);
+}
+
+.settings-content {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.settings-content h1 {
+    margin-bottom: var(--spacing-lg);
+}
+
+.settings-section {
+    margin-bottom: var(--spacing-lg);
+}
+
+.settings-section h3 {
+    margin-bottom: var(--spacing-sm);
+    color: var(--gray-900);
+}
+
+.section-description {
+    color: var(--gray-600);
+    font-size: 0.875rem;
+    margin-bottom: var(--spacing-md);
+}
+
+.info-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: var(--spacing-md);
+}
+
+.info-item label {
+    display: block;
+    font-weight: 600;
+    color: var(--gray-700);
+    margin-bottom: var(--spacing-xs);
+    font-size: 0.875rem;
+}
+
+.info-item p {
+    color: var(--gray-900);
+    font-size: 1rem;
+}
+
+.text-mono {
+    font-family: 'Courier New', monospace;
+    font-size: 0.875rem;
+    color: var(--gray-600);
+}
+
+.preference-options {
+    display: flex;
+    gap: var(--spacing-md);
+    flex-wrap: wrap;
+}
+
+.radio-option {
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-xs);
+    cursor: pointer;
+    padding: var(--spacing-sm) var(--spacing-md);
+    border: 2px solid var(--gray-300);
+    border-radius: var(--radius-md);
+    transition: all 0.2s ease;
+}
+
+.radio-option:hover {
+    border-color: var(--primary-light);
+    background: var(--gray-50);
+}
+
+.radio-option input[type="radio"] {
+    width: auto;
+}
+
+.radio-option input[type="radio"]:checked+span {
+    color: var(--primary);
+    font-weight: 600;
+}
+
+.toggle-options {
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-md);
+}
+
+.toggle-option {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: var(--spacing-sm) 0;
+}
+
+.toggle-option span {
+    font-weight: 500;
+    color: var(--gray-700);
+}
+
+.toggle-option input[type="checkbox"] {
+    width: auto;
+}
+
+.toggle-option input[type="number"] {
+    width: 80px;
+    padding: 0.5rem;
+}
+
+.actions {
+    margin-top: var(--spacing-xl);
+    display: flex;
+    gap: var(--spacing-sm);
+    justify-content: flex-end;
+}
+
+@media (max-width: 768px) {
+    .info-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .preference-options {
+        flex-direction: column;
+    }
+
+    .toggle-option {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: var(--spacing-xs);
+    }
+
+    .actions {
+        justify-content: stretch;
+    }
+
+    .actions button {
+        flex: 1;
+    }
+}
